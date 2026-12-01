@@ -31,7 +31,7 @@
 </head>
 <body>
   <h1>Política de privacidad</h1>
-  <p class="updated">ZT Gym y ZT Gym Socio · Última actualización: 30 de octubre de 2026</p>
+  <p class="updated">ZT Gym y ZT Gym Socio · Última actualización: 1 de diciembre de 2026</p>
 
   <p>
     Esta política describe qué datos usan las aplicaciones <strong>ZT Gym</strong>
@@ -53,16 +53,39 @@
     <li><strong>Del gimnasio (cargados por el dueño o el personal):</strong> nombre y
       datos de contacto del gimnasio.</li>
     <li><strong>De los socios (cargados por el gimnasio):</strong> nombre, DNI,
-      teléfono, email, fecha de nacimiento y contacto de emergencia (estos tres
-      últimos son opcionales), foto de perfil, asistencias, pagos (monto y medio de
-      pago — nunca se procesan ni guardan números de tarjeta) y rutinas de
-      entrenamiento.</li>
+      teléfono, email, fecha de nacimiento, contacto de emergencia, objetivo de
+      entrenamiento y fecha de vencimiento del apto médico (estos últimos son
+      opcionales), foto de perfil, asistencias, pagos (monto y medio de pago — nunca
+      se procesan ni guardan números de tarjeta) y rutinas de entrenamiento. Del
+      apto médico solo se guarda hasta qué fecha es válido, no el certificado ni
+      información clínica.</li>
     <li><strong>Del personal del gimnasio:</strong> nombre de usuario para iniciar
       sesión en la app. La contraseña nunca se guarda en texto plano, solo una
       huella criptográfica que no permite recuperarla.</li>
     <li><strong>De la app del socio:</strong> el socio ve su propio carnet, rutina y
       progreso, y puede marcar los ejercicios que completó. El acceso se vincula a
       su teléfono mediante un código de invitación que le entrega el gimnasio.</li>
+    <li><strong>Medidas corporales (las carga el propio socio):</strong> en la app
+      del socio se pueden anotar peso, altura, porcentaje de grasa, perímetros
+      (cintura, cadera, pecho, brazo y muslo) y notas. Son datos de salud: se
+      guardan <strong>solo en el teléfono del socio</strong>, salvo que él mismo
+      active la opción <em>Compartir mis medidas con el gimnasio</em>, que pide su
+      consentimiento expreso. Ver más abajo.</li>
+  </ul>
+
+  <h2>Medidas corporales compartidas con el gimnasio</h2>
+  <ul>
+    <li>Solo se comparten si el socio lo autoriza desde su app. Sin esa
+      autorización no salen de su teléfono.</li>
+    <li>Mientras las comparta, se guarda una copia en el servidor (Supabase) y el
+      personal del gimnasio puede verlas, sin poder modificarlas, mientras el socio
+      tenga la app vinculada.</li>
+    <li>El socio puede dejar de compartirlas en cualquier momento desde la misma
+      app: la copia se borra del servidor y el gimnasio deja de verlas. En su
+      teléfono siguen guardadas.</li>
+    <li>El socio también puede guardar una copia de sus medidas en un archivo y
+      enviársela a donde quiera (por ejemplo, a su correo) para recuperarlas si
+      cambia de teléfono. Ese archivo queda bajo su control.</li>
   </ul>
 
   <h2>Dónde se guardan los datos</h2>
@@ -75,7 +98,8 @@
 
   <h2>Con quién se comparten los datos</h2>
   <p>
-    Con nadie fuera del gimnasio. Las apps no usan herramientas de analítica,
+    Con nadie fuera del gimnasio (y las medidas corporales, solo con el gimnasio
+    del socio y solo si él lo autoriza). Las apps no usan herramientas de analítica,
     publicidad ni seguimiento de terceros. El botón de WhatsApp dentro de las apps
     solo abre la aplicación de WhatsApp del propio teléfono cuando el usuario decide
     tocarlo; no se envía ningún dato automáticamente.
@@ -84,13 +108,16 @@
   <h2>Por cuánto tiempo</h2>
   <p>
     Mientras el gimnasio use la aplicación. El personal del gimnasio puede borrar
-    la ficha de un socio en cualquier momento desde la propia app.
+    la ficha de un socio en cualquier momento desde la propia app. Las medidas
+    corporales compartidas se guardan mientras el socio las comparta.
   </p>
 
   <h2>Tus derechos</h2>
   <p>
     Si sos socio de un gimnasio que usa ZT Gym y querés acceder, corregir o borrar
-    tus datos, pedíselo directamente al gimnasio: es quien los administra. Si
+    tus datos, pedíselo directamente al gimnasio: es quien los administra. Tus
+    medidas corporales las administrás vos desde la app ZT Gym Socio (podés
+    borrarlas o dejar de compartirlas cuando quieras). Si
     necesitás ayuda adicional, podés escribirnos a los datos de contacto de abajo.
   </p>
 
